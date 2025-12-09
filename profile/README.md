@@ -1,4 +1,6 @@
-## This organization supports the governance of geoIACS Technical Guidelines.
+## This organisation supports the governance of geoIACS Technical Guidelines.
+
+See this [video tutorial](https://public.epsilon-italia.it/IACS/geoIACS_GitHub_videotutorial.mp4) to learn how to interact with the geoIACS GitHub organisation.
 
 <!--
 
